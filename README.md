@@ -1,16 +1,43 @@
-## Hi there 👋
+```
+  ##    ## ##     ## ########  ##     ##  ######  #### ########  #######                                              
+  ##   ##  ##     ## ##     ## ##     ## ##    ##  ##  ##       ##     ##                                             
+  ##  ##   ##     ## ##     ## ##     ## ##        ##  ##       ##     ##                                             
+  #####    ##     ## ########  ##     ##  ######   ##  ######   ##     ##                                             
+  ##  ##   ##     ## ##     ## ##     ##       ##  ##  ##       ##  ## ##                                             
+  ##   ##  ##     ## ##     ## ##     ## ##    ##  ##  ##       ##    ##                                              
+  ##    ##  #######  ########   #######   ######  #### ########  ##### ## 
+```
+<div align="center">
 
-<!--
-**Poter000/Poter000** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+# 😼 About Me:
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+```ts
+def Kubusieq0():
+  print("Age: 15yo"),
+  print("Website: poterowski.ovh"),
+  print("Passion: electronics <3"),
+  print("Contact: soon...")
+```
+
+<div align="center">
+
+# 📋 Languages:
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
+
+# 💻 Infrastructure:
+
+![Coolify](https://img.shields.io/badge/Coolify-6C3483?style=for-the-badge&logo=coolify&logoColor=white)
+
+# 📊 GitHub Stats:
+
+![](https://github-readme-stats.shion.dev/api?username=Jakubeq33&theme=default&hide_border=false&include_all_commits=true&count_private=true)<br/>
+![](https://streak-stats.demolab.com/?user=Jakubeq33&theme=default&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Jakubeq33&theme=default&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
+
+</div>
+
