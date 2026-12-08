@@ -18,7 +18,7 @@ def Kubusieq0():
   print("Age: 15yo"),
   print("Website: poterowski.ovh"),
   print("Passion: electronics <3"),
-  print("Contact: soon...")
+  print("Contact: kontakt@poterowski.ovh")
 ```
 
 <div align="center">
